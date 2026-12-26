@@ -1,0 +1,12 @@
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
